@@ -1,0 +1,9 @@
+CREATE DATABASE crudAgtech;
+
+USE crudAgtech;
+
+CREATE TABLE usuario(
+	id INT AUTO_INCREMENT UNIQUE PRIMARY KEY,
+	nome VARCHAR(50),
+	email VARCHAR(100)
+)
