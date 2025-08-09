@@ -11,7 +11,7 @@ class UserController{
         $dados = $_POST;
 
         if (trim($dados["nome"]) == "" || trim($dados["email"]) == "") {
-            echo json_encode(["message" => "Preencha os dados corretamente"]);
+            echo json_encode(["message" => "Preencha os dados corretamente", "success" => false]);
             return;
         }
 

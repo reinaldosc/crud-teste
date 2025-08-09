@@ -12,10 +12,11 @@ document.addEventListener("DOMContentLoaded", () => {
             contentType: false,
             processData: false,
 
-            success: function (response) {
+            success: function (response) { 
+                response.success != null ? "" : $('#modalUsuario').modal('hide');
                 alert(response.message)
-                atualizarTabela();
-                $('#modalUsuario').modal('hide')
+                atualizarTabela()
+                
             }
         })
     })
